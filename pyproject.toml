@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "script2reel"
+version = "0.1.0"
+description = "Turn a written script into a finished narrated video: shot list, voiceover, synced captions, ffmpeg assembly, thumbnails."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Ahmed Salah"}]
+keywords = ["video", "ffmpeg", "captions", "tts", "documentary", "youtube", "shorts"]
+dependencies = []
+
+[project.optional-dependencies]
+# Optional local TTS engines. None of these are required: any engine that
+# writes a wav file works through the generic command adapter.
+kokoro = ["kokoro>=0.9", "soundfile>=0.12"]
+align = ["faster-whisper>=1.0"]
+
+[project.scripts]
+s2r = "script2reel.cli:main"
+
+[tool.setuptools]
+packages = ["script2reel"]

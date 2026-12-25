@@ -1,0 +1,10 @@
+build/
+out/
+*.mp4
+*.wav
+*.ass
+*.srt
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
