@@ -5,7 +5,7 @@ captions, ffmpeg assembly, thumbnail and publishing sheet. One small text file i
 one MP4 out. No API keys, no paid services, no accounts.
 
 ```bash
-git clone <this repo>
+git clone https://github.com/hrahmedsalah60-alt/script2reel
 cd script2reel
 python -m script2reel.cli demo      # builds a 40 second sample with no assets and no voice engine
 ```
@@ -51,7 +51,7 @@ macOS: `brew install ffmpeg`. Debian/Ubuntu: `sudo apt install ffmpeg`.
 ## Install
 
 ```bash
-git clone <this repo>
+git clone https://github.com/hrahmedsalah60-alt/script2reel
 cd script2reel
 python -m script2reel.cli doctor     # checks ffmpeg, voice engines, fonts
 ```
