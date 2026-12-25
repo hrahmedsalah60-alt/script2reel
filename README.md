@@ -16,15 +16,15 @@ Making a documentary or explainer video is mostly a chain of boring, breakable
 steps: write the script, split it into shots, generate the art, record a voice,
 cut the voice to the pictures, time the captions, render, then write the title,
 description and chapters. Every AI video tool on the market wants to do all of
-that inside its own editor and its own subscription, and most of them stop at a
+that inside its own editor and its own subscription, and many of them stop at a
 30 second clip. The rest of us keep rebuilding the same pipeline out of ffmpeg
 commands in a notebook.
 
-script2reel is that pipeline, written down and tested. It is the tool used to
-produce a real documentary channel: 8 to 10 minute episodes, 100+ shots each,
-built from stills with slow camera moves, a local voice model, and burned
-captions. It is deliberately boring: plain Python, ffmpeg, text files you can
-diff, and no vendor.
+script2reel is that pipeline, written down and tested. The approach comes from a
+real documentary channel: 8 to 10 minute episodes, 100+ shots each, stills with
+slow camera moves, a local voice model and burned captions. This repository is
+that workflow turned into a tool anyone can run. It is deliberately boring:
+plain Python, ffmpeg, text files you can diff, and no vendor.
 
 ## What it does
 
